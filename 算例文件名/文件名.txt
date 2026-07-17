@@ -1,0 +1,5 @@
+﻿SAT测试备选算例\不满足算例\tst_v10_c100.cnf
+SAT测试备选算例\不满足算例\u-problem7-50.cnf
+SAT测试备选算例\满足算例\S\problem1-20.cnf
+SAT测试备选算例\满足算例\S\tst_v25_c100.cnf
+SAT测试备选算例\基准算例\功能测试\sat-20.cnf

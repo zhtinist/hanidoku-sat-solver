@@ -1,0 +1,28 @@
+# ---- Visual Studio / MSBuild 构建产物 ----
+x64/
+Win32/
+Debug/
+Release/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog
+*.recipe
+*.lastbuildstate
+*.VC.db
+*.VC.opendb
+*.user.bak
+
+# ---- 程序运行时生成的中间/结果文件 ----
+other cnf/hanidoku.cnf
+answer to hanidoku/*.cnf
+answer to hanidoku/*.res
+ans/**/*.res
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
